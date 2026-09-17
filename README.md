@@ -1,18 +1,14 @@
-<h1 align=center>Hi 👋, I'm Mattias</h1>
+<h1 align=center>Hi there 👋</h1>
 
 <h3 align=center> A fullstack developer from Sweden</h3>
 
 I’m a software developer focused on web and mobile. I enjoy exploring new tools, experimenting with fresh ideas, and turning concepts into clean, user-friendly solutions.  I'm always looking for opportunities to collaborate, learn, and build exciting digital experiences.
 
-**🚀 Areas I’m passionate about**
+**Areas I’m passionate about**
 - Frontend and backend web development
 - User-centric design and UX
 - Game and interactive media development
 - Agile and test-driven practices
-
-**📚 I’m currently learning**
-- Java Spring
-- React & React Native
 
 ## Current projects
 - [NodeBBReader](https://github.com/mhell/NodeBBApp)
