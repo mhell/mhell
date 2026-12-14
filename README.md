@@ -1,8 +1,8 @@
-<h1 align=center>Hi 👋</h1>
+<h1 align=center>Hey! 👋</h1>
 
-<h3 align=center> I'm a fullstack developer from Sweden</h3>
+<h3 align=center>I'm a Fullstack developer from Sweden</h3>
 
-I’m a software developer focused on web and mobile. I enjoy exploring new tools, experimenting with fresh ideas, and turning concepts into clean, user-friendly solutions.  I'm always looking for opportunities to collaborate, learn, and build exciting digital experiences.
+I enjoy exploring new tools, experimenting with fresh ideas, and turning concepts into clean, user-friendly solutions.  I'm always looking for opportunities to collaborate, learn, and build exciting digital experiences.
 
 **Areas I’m passionate about**
 - Frontend and backend web development
