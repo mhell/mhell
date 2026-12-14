@@ -5,7 +5,7 @@
 I enjoy exploring new tools, experimenting with fresh ideas, and turning concepts into clean, user-friendly solutions.  I'm always looking for opportunities to collaborate, learn, and build exciting digital experiences.
 
 **Areas I’m passionate about**
-- Frontend and backend web development
+- Mobile and web development
 - User-centric design and UX
 - Game and interactive media development
 - Agile and test-driven practices
